@@ -80,6 +80,8 @@ From time to time the app asks whether you like it. If you choose to report a pr
 
 Links such as "Read more on the internet" (Wikipedia), museum pages, sculptor biographies, photo sources and licences, and Google Play open in your browser or another app. Those websites have their own privacy policies.
 
+The app may suggest one of our other apps. To leave out the ones you already have, it checks only whether they are installed; the result stays on your device. Tapping the suggestion opens that app's page on Google Play.
+
 ## Permissions
 
 - **Internet, network state:** ads and Google Play services.

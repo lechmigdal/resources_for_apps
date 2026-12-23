@@ -85,6 +85,8 @@ From time to time the app asks whether you like it. If you choose to report a pr
 
 "Read more on the internet" (Wikipedia) and Google Play open in your browser or another app. "Show on the map" opens Google Maps (the app, if installed, or the website) at the castle's coordinates; the app sends Google Maps only those coordinates, not your location. Those websites and apps have their own privacy policies.
 
+The app may suggest one of our other apps. To leave out the ones you already have, it checks only whether they are installed; the result stays on your device. Tapping the suggestion opens that app's page on Google Play.
+
 ## Permissions
 
 - **Internet, network state:** ads and Google Play services.

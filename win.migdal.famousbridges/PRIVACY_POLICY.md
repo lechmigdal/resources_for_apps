@@ -80,6 +80,8 @@ From time to time the app asks whether you like it. If you choose to report a pr
 
 **Open in Maps** passes the bridge's coordinates and name to the maps app installed on your device; that app's privacy policy applies. Links such as "Read more on Wikipedia", photo sources on Wikimedia Commons, licences and Google Play open in your browser or another app. Those websites have their own privacy policies.
 
+The app may suggest one of our other apps. To leave out the ones you already have, it checks only whether they are installed; the result stays on your device. Tapping the suggestion opens that app's page on Google Play.
+
 ## Permissions
 
 - **Internet, network state:** ads and Google Play services.
