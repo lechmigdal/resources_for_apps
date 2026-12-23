@@ -1,6 +1,6 @@
 # Privacy Policy – Famous Castles: Quiz & Puzzle
 
-**Effective date:** 22 December 2026
+**Effective date:** 23 December 2026
 
 This policy applies to the Android app **Famous Castles: Quiz & Puzzle** (`win.migdal.famouscastles`, "the app"), provided by **Lech Migdal** ("we", "the developer").
 
@@ -25,7 +25,7 @@ The app stores the following in its private storage on your device only:
 - daily wallpaper settings: on / off, time of day, screens, fit, room, and the last castle set with its time;
 - daily notification settings: on / off, time of day, the day a notification was last shown and the day you last opened the app;
 - whether ads have been removed by a purchase, how many Close-Up Eye games were played and on which day a full-screen ad was last shown;
-- whether the intro was shown, and an app launch count used to decide when to ask for feedback;
+- whether the intro was shown, and counts of good game results and opened details pages, used to decide when to ask for feedback;
 - your ad consent choices, and data the Google advertising components keep on the device.
 
 If Android backup is turned on, Android may include app data in the backup of your device (normally in your Google account) or copy it to a new device. We have no access to these backups.
